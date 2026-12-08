@@ -1,0 +1,98 @@
+[
+ {
+  "picture": "cloud_1.png",
+  "corner": [
+   -3.5499,
+   -0.3492,
+   -1.0701
+  ],
+  "cells": [
+   140,
+   71,
+   45
+  ],
+  "cell": 0.05,
+  "columns": 8,
+  "rows": 6
+ },
+ {
+  "picture": "cloud_2.png",
+  "corner": [
+   -2.0233,
+   -0.1851,
+   -1.104
+  ],
+  "cells": [
+   89,
+   68,
+   45
+  ],
+  "cell": 0.05,
+  "columns": 8,
+  "rows": 6
+ },
+ {
+  "picture": "cloud_3.png",
+  "corner": [
+   -1.832,
+   -0.0533,
+   -1.1713
+  ],
+  "cells": [
+   80,
+   67,
+   45
+  ],
+  "cell": 0.05,
+  "columns": 8,
+  "rows": 6
+ },
+ {
+  "picture": "cloud_4.png",
+  "corner": [
+   -3.5823,
+   -0.1466,
+   -1.1387
+  ],
+  "cells": [
+   134,
+   71,
+   43
+  ],
+  "cell": 0.05,
+  "columns": 8,
+  "rows": 6
+ },
+ {
+  "picture": "cloud_5.png",
+  "corner": [
+   -1.875,
+   -0.1104,
+   -1.0545
+  ],
+  "cells": [
+   74,
+   69,
+   43
+  ],
+  "cell": 0.05,
+  "columns": 8,
+  "rows": 6
+ },
+ {
+  "picture": "cloud_6.png",
+  "corner": [
+   -4.5742,
+   -0.3459,
+   -1.1754
+  ],
+  "cells": [
+   168,
+   74,
+   47
+  ],
+  "cell": 0.05,
+  "columns": 8,
+  "rows": 6
+ }
+]
